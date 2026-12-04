@@ -5,23 +5,23 @@ class Mneme < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/tr0mb1r/mneme/releases/download/v1.6.0/mneme-1.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "eab0d3c7a8934b683a6f61d0d59c08cb754d8a15bc74427c276895d39f913fe7"
+      url "https://github.com/tr0mb1r/mneme/releases/download/v1.7.0/mneme-1.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ae94f6173921160ef569cf775b99f5bcef91cf16b59d609964309e2f20ed1fcc"
     end
     on_intel do
-      url "https://github.com/tr0mb1r/mneme/releases/download/v1.6.0/mneme-1.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "0bcdbfd8edbac353732ba4bb07c34d5ef5bc37f50c642992c96aa975a4413599"
+      url "https://github.com/tr0mb1r/mneme/releases/download/v1.7.0/mneme-1.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "dbafa2e1bd4ade7d4b563c9da1050c34594c9a630fb51e6f3f00b2068a7641f8"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tr0mb1r/mneme/releases/download/v1.6.0/mneme-1.6.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "20f44b366379b1e07cd421ba1966a6f52f2e596fab2e35731c6be00f2c94d1a6"
+      url "https://github.com/tr0mb1r/mneme/releases/download/v1.7.0/mneme-1.7.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "059ca95db148f28097ed7597d451d738397f18d50fc104138f564d53c8c7bb25"
     end
     on_intel do
-      url "https://github.com/tr0mb1r/mneme/releases/download/v1.6.0/mneme-1.6.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a95fc45c40067f0054746c220d7b5969bc96e5da5c4ae3ed33acf9d946dd8fcc"
+      url "https://github.com/tr0mb1r/mneme/releases/download/v1.7.0/mneme-1.7.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "255a8d256d2e0253202c49e943bb578e9295c36d94e19d3b5b657dddc79730f9"
     end
   end
 
